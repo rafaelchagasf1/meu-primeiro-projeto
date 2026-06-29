@@ -8,7 +8,10 @@ Este projeto foi criado para aprender a usar Git e GitHub com ajuda do Claude Co
 
 ## Como usar
 
-1. Clone o repositório
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/rafaelchagasf1/meu-primeiro-projeto.git
+   ```
 2. Explore os arquivos
 3. Contribua com melhorias
 
@@ -16,6 +19,11 @@ Este projeto foi criado para aprender a usar Git e GitHub com ajuda do Claude Co
 
 - Git
 - GitHub
+- GitHub CLI
+
+## Licença
+
+Este projeto está sob a licença MIT.
 
 ## Contato
 
